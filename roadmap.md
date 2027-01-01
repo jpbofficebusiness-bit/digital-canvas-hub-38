@@ -13,3 +13,5 @@
 - [x] Align canonical metadata, sitemap and robots discovery with the official www domain.
 - [x] Validate SEO files and document remaining Vercel deployment checks.
 - [x] Deploy the corrected files on Vercel and verify filesystem-first public-page routing; live site serves the new favicon and all internal pages return 200 on direct access.
+
+- [ ] Ask Google to re-crawl the internal pages: /obras still shows an old 404 from 2026-10-25, /o-autor/biografia is unknown to Google and /faq is discovered but not indexed. Needs URL Inspection + Request indexing in Search Console (the API cannot do it).
