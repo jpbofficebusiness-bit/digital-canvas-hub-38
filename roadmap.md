@@ -12,4 +12,4 @@
 - [x] Verify the live www domain and HTTPS redirect without changing DNS or domain settings.
 - [x] Align canonical metadata, sitemap and robots discovery with the official www domain.
 - [x] Validate SEO files and document remaining Vercel deployment checks.
-- [ ] Deploy the corrected files on Vercel and verify filesystem-first public-page routing; vercel.json is prepared, but deployment and live 404 resolution remain blocked on access to the external Vercel deployment.
+- [x] Deploy the corrected files on Vercel and verify filesystem-first public-page routing; live site serves the new favicon and all internal pages return 200 on direct access.
